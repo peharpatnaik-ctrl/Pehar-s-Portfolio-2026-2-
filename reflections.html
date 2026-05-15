@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reflections | Pehar Patnaik Career Portfolio</title>
+<style>
+
+:root{--bg:#f6efe6;--cream:#fffaf3;--brown:#3b2415;--tan:#c9ab83;--muted:#6f5b4b;--card:#fff7ec}
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--brown);line-height:1.6}
+header{padding:22px 7%;background:#efe2d1;border-bottom:1px solid #d2b995;position:sticky;top:0;z-index:10}
+nav{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px}
+nav a,.btn{color:var(--brown);background:#fff7ec;border:1px solid var(--tan);padding:9px 13px;border-radius:999px;text-decoration:none;font-weight:700}
+section{padding:55px 7%;max-width:1180px;margin:auto}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center;padding-top:55px}
+h1{font-size:clamp(38px,6vw,78px);line-height:1;margin:0 0 14px}
+h2{font-size:38px;margin:0 0 20px;border-bottom:2px solid var(--tan);display:inline-block}
+h3{font-size:24px;margin-bottom:8px}
+.card{background:var(--cream);border:1px solid #dec8aa;border-radius:22px;padding:24px;margin:16px 0;box-shadow:0 8px 22px rgba(80,54,32,.08)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+img{max-width:100%;height:auto;border-radius:18px}
+.hero img{width:100%;max-height:560px;object-fit:cover;box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.small{color:var(--muted);font-size:.95rem}
+.badge{display:inline-block;background:#ead8c0;padding:7px 11px;border-radius:999px;margin:4px;font-weight:700}
+iframe,.doc-img{width:100%;border:1px solid #d3b895;border-radius:18px;background:white}
+footer{padding:30px 7%;background:#3b2415;color:#fffaf3;text-align:center}
+@media(max-width:800px){.hero{grid-template-columns:1fr}header{position:static}}
+
+
+:root {
+  --cream: #f5efe5;
+  --sand: #e8dbc8;
+  --camel: #b89b74;
+  --brown: #3b2616;
+  --soft-brown: #705640;
+  --white: #fffaf4;
+  --green: #78856f;
+  --shadow: 0 18px 45px rgba(59, 38, 22, 0.12);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: var(--brown);
+  background: var(--cream);
+  line-height: 1.6;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(245, 239, 229, 0.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(59, 38, 22, 0.12);
+  padding: 18px 6vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+.brand { display: flex; align-items: center; gap: 15px; }
+.monogram {
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  background: var(--brown);
+  color: var(--cream);
+  display: grid; place-items: center;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.brand h1 { margin: 0; font-size: 1.35rem; }
+.brand p { margin: 0; color: var(--soft-brown); font-size: .9rem; }
+nav { display: flex; flex-wrap: wrap; gap: 13px; justify-content: flex-end; }
+nav a {
+  color: var(--brown);
+  text-decoration: none;
+  font-size: .92rem;
+  padding: 8px 10px;
+  border-radius: 999px;
+}
+nav a:hover { background: var(--sand); }
+
+.section { padding: 80px 7vw; }
+.beige { background: #efe4d2; }
+.hero {
+  min-height: 88vh;
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 50px;
+  background:
+    radial-gradient(circle at 85% 10%, rgba(184,155,116,.4), transparent 35%),
+    linear-gradient(135deg, var(--cream), #efe3cf);
+}
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: var(--green);
+  font-size: .78rem;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+h2 { font-size: clamp(2.2rem, 6vw, 5.6rem); line-height: .95; margin: 0 0 20px; }
+.section-title h2 { font-size: clamp(2.1rem, 4vw, 4rem); }
+.lead { font-size: 1.18rem; max-width: 650px; }
+.hero-buttons { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 28px; }
+.button {
+  display: inline-block;
+  background: var(--brown);
+  color: var(--cream);
+  padding: 12px 20px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+}
+.button.outline { background: transparent; color: var(--brown); border: 1px solid var(--brown); }
+.hero-card, .card, .work-card, .stat-card {
+  background: var(--white);
+  border: 1px solid rgba(59, 38, 22, 0.12);
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+}
+.hero-card { padding: 18px; transform: rotate(1deg); }
+.hero-card img, .linkedin img, .work-card img, .thumb { width: 100%; display: block; border-radius: 20px; }
+
+.grid { display: grid; gap: 28px; }
+.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.small-top { margin-top: 28px; }
+.card { padding: 30px; }
+.card h3, .work-content h3 { font-size: 1.55rem; margin-top: 0; }
+.card.soft { background: #fff7ed; }
+ul { padding-left: 22px; }
+a { color: #4f6c5e; }
+.linkedin img { margin-top: 18px; border: 1px solid rgba(59,38,22,.12); }
+.reference-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.work-card { overflow: hidden; display: grid; grid-template-columns: .8fr 1.2fr; }
+.work-card img { height: 100%; object-fit: cover; border-radius: 0; }
+.work-content { padding: 28px; }
+.thumb { background: var(--white); padding: 8px; box-shadow: var(--shadow); }
+.stat-card { padding: 28px; text-align: center; }
+.stat-card span { display: block; color: var(--green); text-transform: uppercase; letter-spacing: 2px; font-size: .75rem; }
+.stat-card strong { display: block; font-size: 1.3rem; margin-top: 8px; }
+footer { text-align: center; padding: 35px 7vw; background: var(--brown); color: var(--cream); }
+
+@media (max-width: 900px) {
+  .site-header { flex-direction: column; align-items: flex-start; }
+  .hero, .two, .three, .work-card, .reference-grid { grid-template-columns: 1fr; }
+  .hero { min-height: auto; }
+}
+
+
+.portrait-card img{height:520px; object-fit:cover; object-position:center; border-radius:22px;}
+.linkedin img{display:block; width:100%; margin-top:16px; border-radius:16px; border:1px solid rgba(73,55,35,.15); box-shadow:0 10px 25px rgba(54,42,30,.10);}
+.lead-mini{font-size:1rem; color:#6b5d50; max-width:800px;}
+.sample-gallery{display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:18px; margin:18px 0 34px;}
+.sample-gallery figure{margin:0; background:#f7f1e8; border:1px solid rgba(73,55,35,.12); border-radius:18px; padding:10px; box-shadow:0 8px 18px rgba(54,42,30,.08);}
+.sample-gallery img{width:100%; height:310px; object-fit:cover; object-position:top; border-radius:12px; display:block;}
+.sample-gallery figcaption{text-align:center; margin-top:8px; color:#6b5d50; font-size:.85rem;}
+h4{font-size:1.25rem; margin-top:26px; color:#3d2a1b;}
+
+
+
+main{min-height:70vh}
+.page-section{padding:55px 7%;max-width:1180px;margin:auto}
+nav a.active{background:#3b2415;color:#fffaf3}
+.card img{display:block;margin:auto}
+
+</style>
+</head>
+<body>
+<header class="site-header">
+    <div class="brand">
+      <span class="monogram">PP</span>
+      <div>
+        <h1>Pehar Patnaik</h1>
+        <p>Career Portfolio | Business Ownership 2026</p>
+      </div>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="personal-growth.html">Personal Growth</a>
+      <a href="professional-development.html">Professional Development</a>
+      <a href="cte-work-samples.html">CTE Work Samples</a>
+      <a href="reflections.html" class="active">Reflections</a>
+      <a href="recognition.html">Recognition</a>
+    </nav>
+  </header>
+<main>
+<section id="reflections" class="section beige">
+      <div class="section-title">
+        <p class="eyebrow">Category 4</p>
+        <h2>Reflections & Writing Samples</h2>
+      </div>
+      <div class="grid two">
+        <article class="card">
+          <h3>Leadership Development Reflection</h3>
+          <p>Through DECA and group projects, I learned that leadership is not just about taking charge. It is also about organizing the team, listening to others, and helping people feel confident in their roles.</p>
+          <p>My leadership style is more direct and goal-oriented, but I am working on balancing that with patience and collaboration.</p>
+        </article>
+        <article class="card">
+          <h3>Career Reflection</h3>
+          <p>This portfolio shows how my interest in business has grown from classroom projects into real experiences like DECA competitions, customer service, and internship feedback.</p>
+          <p>I want my professional brand to show that I am hardworking, organized, responsible, and willing to keep improving.</p>
+        </article>
+      </div>
+    </section>
+</main>
+<footer>
+  <p>Pehar Patnaik | Career Portfolio | Business Ownership 2026</p>
+</footer>
+</body>
+</html>
